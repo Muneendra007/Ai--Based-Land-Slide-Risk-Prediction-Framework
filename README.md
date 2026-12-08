@@ -18,7 +18,7 @@ The goal of this system is to provide an end-to-end predictive risk assessment p
 - Trigger and broadcast multi-level early warning alerts.
 - Present dashboards, risk analytics, and comprehensive historical incident reports.
 
----
+--- 
 
 ## 2. Technology Stack
 
