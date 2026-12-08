@@ -4,6 +4,7 @@
 
 A software-only web platform designed to collect environmental, geological, and meteorological data, predict landslide occurrences using machine learning, and deliver actionable early warning alerts across susceptible geographical zones (with long-term focus across India).
 
+
 ---
 
 ## 1. Project Objective
